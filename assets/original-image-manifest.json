@@ -1,0 +1,80 @@
+[
+  {
+    "source": "https://www.arcs.af/sites/default/files/2020-07/whatsapp_image_2020-07-20_at_10.34.png",
+    "local": "assets/images/01-logo-main.png",
+    "bytes": 224237,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2025-02/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%DB%8C%D9%BC%203%20%283%29_0.jpg",
+    "local": "assets/images/02-hero-clinic.jpg",
+    "bytes": 1681986,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2025-02/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%DB%8C%D9%BC%205%20%282%29_2.jpg",
+    "local": null,
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1059: The handshake operation timed out>"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2022-12/wbg%2045_Page_3.jpg",
+    "local": "assets/images/04-hero-community.jpg",
+    "bytes": 683760,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2022-12/wbg%2045_Page_2.jpg",
+    "local": "assets/images/05-hero-volunteers.jpg",
+    "bytes": 671960,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2022-12/wbg%2045_Page_1.jpg",
+    "local": "assets/images/06-hero-support.jpg",
+    "bytes": 678482,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2025-07/whatsapp_image_2025-07-13_at_19.15.46_380d0273.jpg",
+    "local": "assets/images/07-media-relief-to-recovery.jpg",
+    "bytes": 610831,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2026-05/img-20260527-wa0022.jpg",
+    "local": "assets/images/08-news-qurbani-kabul.jpg",
+    "bytes": 446556,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2026-05/img-20260526-wa0039.jpg",
+    "local": "assets/images/09-news-livelihood-nangarhar.jpg",
+    "bytes": 162013,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2026-05/img-20260526-wa0037.jpg",
+    "local": "assets/images/10-news-flood-badakhshan.jpg",
+    "bytes": 504784,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2026-02/gt1.jpeg",
+    "local": "assets/images/11-jobs-nurse.jpeg",
+    "bytes": 473396,
+    "status": "downloaded"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2025-05/d2c1df21-5f74-4ad2-b899-1f1b733f5eb4.jpg",
+    "local": null,
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "source": "https://www.arcs.af/sites/default/files/2020-07/whatsapp_image_2020-07-20_at_10.34_0.png",
+    "local": "assets/images/13-footer-logo.png",
+    "bytes": 224237,
+    "status": "downloaded"
+  }
+]

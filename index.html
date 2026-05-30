@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Afghan Red Crescent Society | Redesigned Homepage</title>
+    <meta name="description" content="A cleaner, more user-friendly redesign concept for the Afghan Red Crescent Society homepage using original ARCS website images.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="contact-bar">
+        <div class="container contact-bar__inner">
+          <a href="mailto:ir@arcs.af">ir@arcs.af</a>
+          <a href="tel:+930785558964">+93 (0) 785 558 964</a>
+          <span data-i18n="addressShort">HQ Afshar-Sillo, Fifth District, Kabul</span>
+          <div class="contact-bar__links" aria-label="Language and social links">
+            <div class="language-dropdown">
+              <button class="language-button" type="button" aria-expanded="false" aria-controls="language-menu">
+                <span data-current-language>English</span>
+                <span aria-hidden="true">v</span>
+              </button>
+              <div class="language-menu" id="language-menu" role="menu">
+                <button type="button" role="menuitem" data-lang-option="en">English</button>
+                <button type="button" role="menuitem" data-lang-option="ps">Pashto</button>
+                <button type="button" role="menuitem" data-lang-option="dr">Dari</button>
+              </div>
+            </div>
+            <a href="https://www.facebook.com/ARCSaf/">Facebook</a>
+            <a href="https://www.youtube.com/channel/UCkUtdhq2lKaJHVs2myF27Xw">YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <div class="container main-nav__inner">
+          <a class="brand" href="https://www.arcs.af/en/">
+            <img src="assets/images/01-logo-main.png" alt="Afghan Red Crescent Society logo">
+            <span>
+              <strong data-i18n="brandName">Afghan Red Crescent Society</strong>
+              <small data-i18n="brandTagline">Humanitarian service across Afghanistan</small>
+            </span>
+          </a>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+            <span class="nav-toggle__mark" aria-hidden="true"></span>
+            <span class="nav-toggle__label" data-i18n="menu">Menu</span>
+          </button>
+
+          <div class="nav-menu" id="nav-menu">
+            <a href="#work" data-i18n="navWork">What we do</a>
+            <a href="#news" data-i18n="navNews">News</a>
+            <a href="#opportunities" data-i18n="navJobs">Jobs</a>
+            <a href="#media" data-i18n="navMedia">Media</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+            <a class="nav-cta" href="#support" data-i18n="navSupport">Support ARCS</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true">
+          <img id="hero-image" src="assets/images/10-news-flood-badakhshan.jpg" alt="">
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <p class="eyebrow" data-i18n="heroEyebrow">Official humanitarian society</p>
+            <h1 id="hero-title" data-i18n="heroTitle">Afghan Red Crescent Society</h1>
+            <p class="hero__lead" data-i18n="heroLead">A clearer homepage for emergency relief, health services, volunteer work, jobs, and public updates from ARCS.</p>
+            <div class="hero__actions" id="support">
+              <a class="button button--primary" href="#contact"><span aria-hidden="true">+</span> <span data-i18n="requestSupport">Request support</span></a>
+              <a class="button button--light" href="#news"><span aria-hidden="true">i</span> <span data-i18n="latestUpdates">See latest updates</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="container hero-selector" aria-label="Homepage image selection">
+          <button class="hero-dot is-active" type="button" data-hero-image="assets/images/10-news-flood-badakhshan.jpg" aria-label="Show relief distribution homepage image"></button>
+          <button class="hero-dot" type="button" data-hero-image="assets/images/08-news-qurbani-kabul.jpg" aria-label="Show Kabul distribution homepage image"></button>
+          <button class="hero-dot" type="button" data-hero-image="assets/images/09-news-livelihood-nangarhar.jpg" aria-label="Show livelihood support homepage image"></button>
+          <button class="hero-dot" type="button" data-hero-image="assets/images/02-hero-clinic.jpg" aria-label="Show clinic homepage image"></button>
+        </div>
+      </section>
+
+      <section class="stats-section" aria-label="Fast information">
+        <div class="container stats-grid">
+          <div class="stat-card">
+            <span class="metric">2,000</span>
+            <span data-i18n="statKabul">families reached in the latest Kabul Qurbani distribution</span>
+          </div>
+          <div class="stat-card">
+            <span class="metric">54</span>
+            <span data-i18n="statBadakhshan">flood-affected families supported in Badakhshan</span>
+          </div>
+          <div class="stat-card">
+            <span class="metric">24/7</span>
+            <span data-i18n="statContact">public contact information kept visible</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="work">
+        <div class="container section__header">
+          <p class="eyebrow" data-i18n="workEyebrow">What we do</p>
+          <h2 data-i18n="workTitle">Services organized around public needs</h2>
+          <p data-i18n="workLead">Instead of long dropdowns, the homepage now groups ARCS work into plain service areas that people can understand at a glance.</p>
+        </div>
+        <div class="container service-grid">
+          <article class="service-card">
+            <span aria-hidden="true">01</span>
+            <h3 data-i18n="serviceDisasterTitle">Disaster management</h3>
+            <p data-i18n="serviceDisasterText">Rapid relief, emergency non-food items, and response updates for flood, earthquake, and crisis-affected families.</p>
+          </article>
+          <article class="service-card">
+            <span aria-hidden="true">02</span>
+            <h3 data-i18n="serviceHealthTitle">Health services</h3>
+            <p data-i18n="serviceHealthText">Clinical support, referrals, and health-care programs presented with direct access instead of buried menu links.</p>
+          </article>
+          <article class="service-card">
+            <span aria-hidden="true">03</span>
+            <h3 data-i18n="serviceVolunteerTitle">Youth and volunteers</h3>
+            <p data-i18n="serviceVolunteerText">Volunteer pathways, field activity, and community service made visible for people who want to participate.</p>
+          </article>
+          <article class="service-card">
+            <span aria-hidden="true">04</span>
+            <h3 data-i18n="serviceLivelihoodTitle">Livelihood support</h3>
+            <p data-i18n="serviceLivelihoodText">Economic recovery work and assistance for affected households highlighted through the latest verified stories.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="news">
+        <div class="container split-heading">
+          <div>
+            <p class="eyebrow" data-i18n="newsEyebrow">Latest news</p>
+            <h2 data-i18n="newsTitle">Recent ARCS field updates</h2>
+          </div>
+          <a class="text-link" href="https://www.arcs.af/news" data-i18n="allNews">All news</a>
+        </div>
+
+        <div class="container news-grid">
+          <article class="news-card news-card--feature">
+            <img src="assets/images/08-news-qurbani-kabul.jpg" alt="ARCS Qurbani meat distribution in Kabul">
+            <div class="news-card__body">
+              <time datetime="2026-05-27" data-i18n="newsDateOne">Wed, May 27, 2026</time>
+              <h3 data-i18n="newsOneTitle">Kabul: Qurbani meat distributed to 2,000 vulnerable families</h3>
+              <p data-i18n="newsOneText">Ten tons of Qurbani meat were distributed to families from different districts of Kabul.</p>
+              <a href="https://www.arcs.af/index.php/en/kabul-occasion-eid-al-adha-qurbani-meat-distributed-2000-vulnerable-families" data-i18n="readUpdate">Read update</a>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <img src="assets/images/09-news-livelihood-nangarhar.jpg" alt="Livelihood assistance distribution in Nangarhar">
+            <div class="news-card__body">
+              <time datetime="2026-05-26" data-i18n="newsDateTwo">Tue, May 26, 2026</time>
+              <h3 data-i18n="newsTwoTitle">Livelihood assistance provided to 100 earthquake-affected families</h3>
+              <p data-i18n="newsTwoText">Families in Dara-e-Noor District received support aimed at economic recovery.</p>
+              <a href="https://www.arcs.af/index.php/en/towards-economic-empowerment-livelihood-assistance-provided-100-earthquake-affected-families" data-i18n="readUpdate">Read update</a>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <img src="assets/images/10-news-flood-badakhshan.jpg" alt="Relief items for flood-affected families in Badakhshan">
+            <div class="news-card__body">
+              <time datetime="2026-05-26" data-i18n="newsDateTwo">Tue, May 26, 2026</time>
+              <h3 data-i18n="newsThreeTitle">Emergency non-food relief items distributed in Badakhshan</h3>
+              <p data-i18n="newsThreeText">Relief items reached 54 flood-affected families in Jurm District.</p>
+              <a href="https://www.arcs.af/index.php/en/badakhshan-emergency-non-food-relief-items-distributed-54-flood-affected-families" data-i18n="readUpdate">Read update</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="opportunities">
+        <div class="container opportunities">
+          <div>
+            <p class="eyebrow" data-i18n="jobsEyebrow">Vacancies and announcements</p>
+            <h2 data-i18n="jobsTitle">Readable public notices</h2>
+            <p data-i18n="jobsLead">The original homepage includes vacancy cards, but several English pages show broken text encoding. This version keeps the section useful by using plain labels and clean summaries.</p>
+            <div class="notice-list" role="list">
+              <a role="listitem" href="https://www.arcs.af/vacancies">
+                <strong data-i18n="jobOneTitle">Emergency department nurses</strong>
+                <span data-i18n="jobLocation">Kabul - Health Care - Full time</span>
+              </a>
+              <a role="listitem" href="https://www.arcs.af/vacancies">
+                <strong data-i18n="jobTwoTitle">ECG technician / nurse</strong>
+                <span data-i18n="jobLocation">Kabul - Health Care - Full time</span>
+              </a>
+              <a role="listitem" href="https://www.arcs.af/announcements">
+                <strong data-i18n="jobThreeTitle">Contracts and procurement</strong>
+                <span data-i18n="jobAnnouncements">Open public announcements</span>
+              </a>
+            </div>
+          </div>
+          <img src="assets/images/11-jobs-nurse.jpeg" alt="ARCS vacancy notice image">
+        </div>
+      </section>
+
+      <section class="section" id="media">
+        <div class="container media-feature">
+          <img src="assets/images/07-media-relief-to-recovery.jpg" alt="ARCS relief to recovery media image">
+          <div>
+            <p class="eyebrow" data-i18n="mediaEyebrow">Media</p>
+            <h2 data-i18n="mediaTitle">From relief to recovery</h2>
+            <p data-i18n="mediaLead">Photos, video thumbnails, social updates, and publications are valuable original content. The redesign turns that into a single media spotlight with a clear path to the full gallery.</p>
+            <a class="button button--outline" href="https://www.arcs.af/dr/media-gallery"><span aria-hidden="true">></span> <span data-i18n="mediaButton">Open media gallery</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="contact">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+            <h2 data-i18n="contactTitle">Clear contact information on every visit</h2>
+            <p data-i18n="contactLead">People looking for support should not have to search through the footer first. The redesign repeats the essential public contact details in a calm, high-contrast section.</p>
+          </div>
+          <address>
+            <strong data-i18n="contactOffice">ARCS Headquarters</strong>
+            <span data-i18n="addressFull">Afshar-Sillo, Fifth District, Kabul, Afghanistan</span>
+            <a href="mailto:ir@arcs.af">ir@arcs.af</a>
+            <a href="tel:+930785558964">+93 (0) 785 558 964</a>
+          </address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="footer-brand" href="https://www.arcs.af/en/">
+          <img src="assets/images/13-footer-logo.png" alt="">
+          <span>ARCS</span>
+        </a>
+        <p data-i18n="footerText">Redesign concept built with original ARCS website images downloaded locally.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
